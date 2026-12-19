@@ -2,6 +2,8 @@
 
 Welcome! This guide is for office staff, administrators, dispatchers and field technicians. Open the [CRM](https://crm.atlantiscleaninggroup.com/) on your computer or phone. Use the same personal work account every time.
 
+> **Release preview:** This guide describes the tested internal CRM workspace upgrade. It is ready for deployment review. The live CRM will show this interface after the release is approved and deployed. Screenshots and recordings use isolated training data.
+
 ## Start here
 
 | I want to… | Guide | Who |
@@ -18,12 +20,13 @@ Welcome! This guide is for office staff, administrators, dispatchers and field t
 
 ## Short video tutorials
 
-These captioned tutorials use actual CRM screenshots and instruction screens. Download the MP4 files and open them if GitHub does not play them inline.
+The first two tutorials record the new CRM workflows. The remaining tutorials cover existing quote, dispatch and staff functions. Download the MP4 files and open them if GitHub does not play them inline.
 
 - [01 — Set up Carpet Cleaning](videos/01-carpet-cleaning.mp4)
 - [02 — Create a booking](videos/02-create-booking.mp4)
 - [03 — Review quotes, dispatch and invoice](videos/03-quotes-dispatch-invoices.mp4)
 - [04 — Set up staff and scheduling](videos/04-staff-scheduling.mp4)
+- [05 — Website booking and CRM integration test](videos/05-website-booking-proof.mp4) (isolated QA recording from the pricing release)
 
 ## Daily office checklist
 
@@ -37,3 +40,5 @@ These captioned tutorials use actual CRM screenshots and instruction screens. Do
 Customer information belongs inside the CRM. Use the individual staff login and avoid sharing account passwords. Screenshots in this guide use empty forms or service configuration examples. Example prices are for learning and must be replaced with the company's approved prices before publishing.
 
 [Public booking page](https://atlantiscleaninggroup.com/booking/)
+
+
