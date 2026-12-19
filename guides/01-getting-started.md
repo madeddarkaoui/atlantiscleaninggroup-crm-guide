@@ -16,7 +16,7 @@ If you forget your password, choose **Set or reset staff password**, enter your 
 
 Administrators see Agenda, Quotes, Customers & Booking, Services & Pricing, Scheduling Settings, Staff & Access and My Profile. A field technician sees **My jobs** and **My profile**.
 
-On a mobile phone, the same CRM opens in a browser. Tap the workspace buttons. Scroll horizontally within a table if you need to see additional columns or the three-dot actions menu.
+Use the panel icon beside the Atlantis logo to collapse or expand the main navigation and give your workspace more room. On a mobile phone, open the navigation with the same icon, then tap a workspace. The navigation closes after selection. Scroll horizontally within a table if you need to see additional columns or the three-dot actions menu.
 
 ## Update your profile
 

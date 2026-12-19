@@ -28,6 +28,7 @@ The first two tutorials record the new CRM workflows. The remaining tutorials co
 - [04 — Set up staff and scheduling](videos/04-staff-scheduling.mp4)
 - [05 — Website booking and CRM integration test](videos/05-website-booking-proof.mp4) (isolated QA recording from the pricing release)
 - [06 — Measured-area estimates and draft price checks](videos/06-measurements-and-drafts.mp4)
+- [07 — Expand your workspace and delete unpublished drafts](videos/07-workspace-and-draft-deletion.mp4)
 
 ## Daily office checklist
 

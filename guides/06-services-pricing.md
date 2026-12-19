@@ -13,6 +13,12 @@ The administrator manages the catalog used by internal and website bookings. Pub
 
 ![Service catalog and Items & Pricing tab](../images/01-catalog.png)
 
+Use the panel icon at the top of the Service catalog to collapse it while editing. Select **Show service catalog** to reopen it. The main navigation can also be collapsed independently using the icon beside the logo. Your selected service and draft remain available.
+
+![Pricing workspace with both panels collapsed](../images/34-expanded-workspace.png)
+
+[Watch the workspace and draft deletion tutorial](../videos/07-workspace-and-draft-deletion.mp4)
+
 ## 2. Edit a draft
 
 The published item table appears immediately when a configuration exists. Choose **Edit published options in a draft** or **Create booking options** to make changes. Choose **Edit as new draft** to revise a previously saved draft. The six tabs organize the configuration.
@@ -67,6 +73,7 @@ In **Questions**, choose the scope, add an entry, choose its response type and s
 2. Use the sticky **Save draft** button to persist the complete revision. Saving a single entry in its editor does not publish the service.
 3. To save and publish the current changes, choose **Review & publish**, inspect the confirmation, then **Save and publish**. You can also open Saved drafts and publish an approved saved revision. Test the options in **Customers & Booking** and the public booking page.
 4. Correct published configuration by opening a new draft, applying the correction, saving and publishing the approved replacement.
+5. To remove an unwanted saved revision, expand **Saved drafts**, choose **Delete draft** and confirm. For simple rates, expand **Legacy pricing · simple rate records**, locate the unpublished rate under **Rate drafts**, and choose **Delete draft**. Published and superseded revisions remain protected.
 
 ![Customer-facing draft preview](../images/03-draft-preview.png)
 
