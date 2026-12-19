@@ -2,7 +2,7 @@
 
 Welcome! This guide is for office staff, administrators, dispatchers and field technicians. Open the [CRM](https://crm.atlantiscleaninggroup.com/) on your computer or phone. Use the same personal work account every time.
 
-> **Refinement preview:** This branch documents the tested upcoming interface refinement. Deployment requires owner approval. Screenshots and recordings use isolated training data including illustrative job durations and fictional staff. Use the live published catalog for customer prices.
+> **Current CRM release:** The compact pricing workspace and live booking estimates are deployed. Screenshots and recordings use isolated training data including illustrative job durations and fictional staff. Use the live published catalog for actual customer prices and scheduling.
 
 ## Start here
 
@@ -41,6 +41,7 @@ The first two tutorials record the new CRM workflows. The remaining tutorials co
 Customer information belongs inside the CRM. Use the individual staff login and avoid sharing account passwords. Screenshots in this guide use empty forms or service configuration examples. Example prices are for learning and must be replaced with the company's approved prices before publishing.
 
 [Public booking page](https://atlantiscleaninggroup.com/booking/)
+
 
 
 
