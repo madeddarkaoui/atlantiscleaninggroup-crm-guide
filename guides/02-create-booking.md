@@ -9,12 +9,14 @@ Use this workflow during a customer call. The CRM calculates prices using the pu
 1. Open **Customers & Booking**. Enter the five-digit ZIP of the property.
 2. Four main services appear first: Carpet Cleaning, Area Rug Cleaning, Upholstery Cleaning and Water Damage Remediation. Click **Show more services** to reveal four more at a time or search for any active service.
 3. Click **Configure service**. In the side panel select the service type if required, add the requested items using the quantity controls, and enter measurements, treatments and answers.
-4. Click **Save service** to add it to the booking. Open **Edit configuration** to change it or **Remove** to remove only that service.
+4. Review the live service estimate and duration in the sticky panel footer. It updates as quantities, measurements and treatments change. Click **Save service** to add it to the booking. Open **Edit configuration** to change it or **Remove** to remove only that service.
 5. Review the booking summary. It includes authoritative estimated prices, minimums and duration. An updating or pending price must be confirmed by phone when required. Click **Check availability** when the estimate is ready.
 
 ![Featured services](../images/04-booking.png)
 
-![Carpet configuration with quantity controls](../images/05-sheet.png)
+![Carpet configuration and live estimate](../images/05-sheet.png)
+
+![Treatment estimate](../images/33-treatment-estimate.png)
 
 ### Measured areas and furniture
 
@@ -25,6 +27,8 @@ Use this workflow during a customer call. The CRM calculates prices using the pu
 
 ![Rug measurements](../images/13-rug.png)
 
+![Measured service with a published price](../images/31-measured-estimate.png)
+
 ![Multiple selected services and estimate](../images/14-multiple.png)
 
 ![Mobile configuration](../images/22-mobile-sheet.png)
@@ -34,6 +38,8 @@ Use this workflow during a customer call. The CRM calculates prices using the pu
 1. Choose an available arrival window in US Eastern Time, or use **Next seven days** to search farther ahead.
 2. For manual review, enter a preferred date and time if the customer has one. Requests with unknown durations or prices remain pending until the office validates them.
 3. Click **Continue to customer**.
+
+![Available windows in the isolated fixture](../images/28-available-windows.png)
 
 ![Pending scheduling review](../images/07-scheduling.png)
 
@@ -53,10 +59,16 @@ Use this workflow during a customer call. The CRM calculates prices using the pu
 
 ![Review quote](../images/16-review.png)
 
-![Test request receipt](../images/17-receipt.png)
+![Confirmed booking review in the test fixture](../images/29-confirmed-review.png)
+
+![Confirmed test booking](../images/30-confirmed-receipt.png)
+
+![Manual-review test request](../images/17-receipt.png)
 
 ## Website customers
 
 Public customers start at the [website booking page](https://atlantiscleaninggroup.com/booking/). Their requests appear in **Quotes** and **Agenda**; campaign leads may initially contain fewer contact details. See [Quotes and dispatch](03-quotes-and-dispatch.md). This CRM release retains the existing public booking interface.
 
 The figures and customer records in these tutorials come from isolated training tests. Use the published company rates for real customers.
+
+

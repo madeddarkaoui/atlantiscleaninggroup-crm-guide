@@ -15,7 +15,7 @@ The administrator manages the catalog used by internal and website bookings. Pub
 
 ## 2. Edit a draft
 
-Choose **Edit published options in a draft** or **Create booking options**. Choose **Edit as new draft** to revise a previously saved draft. The six tabs organize the configuration.
+The published item table appears immediately when a configuration exists. Choose **Edit published options in a draft** or **Create booking options** to make changes. Choose **Edit as new draft** to revise a previously saved draft. The six tabs organize the configuration.
 
 | Tab | Purpose |
 |---|---|
@@ -33,11 +33,13 @@ Keep automatic confirmation disabled until the owner approves both durations and
 1. In **Sub-services**, choose **Add sub-service**. Enter a name, optional description, active status and approved minimum. Enable phone review for a bespoke commercial quote. Save the entry to the draft.
 2. Go to **Items & Pricing** and select the booking scope, such as Residential. Choose direct service options for services without sub-services.
 3. Choose **Add booking item** or **Edit** beside an existing item. The focused editor allows you to set the name, booking unit, price or phone quote, duration and active status. The stable code is generated for new entries and preserved when editing an existing entry.
-4. Use quantity limits, exclusive group and size presets for advanced measurement rules. Save to draft.
+4. Open **Advanced settings** for stable codes, quantity limits, area weights, exclusive groups and size presets. Click **Save to draft**. Use the three-dot menu beside Edit to reorder or remove entries.
 
 ![Sub-services table](../images/19-subservices.png)
 
 ![Booking item editor](../images/02-item.png)
+
+![Advanced settings](../images/24-advanced-settings.png)
 
 ### Pricing rules
 
@@ -57,15 +59,28 @@ In **Questions**, choose the scope, add an entry, choose its response type and s
 
 ![Questions tab](../images/21-questions.png)
 
+![Question action menu](../images/25-question-actions.png)
+
 ## 5. Preview, save and publish
 
 1. Choose **Preview booking** to inspect the draft's customer-facing fields. Estimates in the live booking flow still use published pricing.
-2. Click **Save draft** to persist the complete revision. Saving a single entry in its editor does not publish the service.
-3. Find the saved revision number. Choose **Publish**, review the confirmation, and confirm only once the owner has approved all changes. Test the options in **Customers & Booking** and the public booking page.
+2. Use the sticky **Save draft** button to persist the complete revision. Saving a single entry in its editor does not publish the service.
+3. To save and publish the current changes, choose **Review & publish**, inspect the confirmation, then **Save and publish**. You can also open Saved drafts and publish an approved saved revision. Test the options in **Customers & Booking** and the public booking page.
 4. Correct published configuration by opening a new draft, applying the correction, saving and publishing the approved replacement.
 
 ![Customer-facing draft preview](../images/03-draft-preview.png)
 
+![Sticky draft actions](../images/23-sticky-actions.png)
+
+![Review and publish](../images/26-review-publish.png)
+
 ![Saved revision confirmation](../images/11-saved-draft.png)
 
-Legacy simple rates remain in their existing panels for services that still use them. Review the service's published booking configuration to determine which pricing applies.
+Expand **Legacy pricing · simple rate records** for services that still use simple rates. Review the service's published booking configuration to determine which pricing applies.
+
+
+![Legacy pricing disclosure](../images/27-legacy-pricing.png)
+
+When a description contains a dollar amount that differs from its configured unit price, the editor displays a review reminder. Correct the description as part of the draft.
+
+![Description price warning](../images/32-description-warning.png)
